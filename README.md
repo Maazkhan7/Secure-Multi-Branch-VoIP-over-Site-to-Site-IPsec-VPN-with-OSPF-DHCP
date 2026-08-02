@@ -1,0 +1,2 @@
+# Secure-Multi-Branch-VoIP-over-Site-to-Site-IPsec-VPN-with-OSPF-DHCP
+Two branch offices, each running their own Cisco CallManager Express (CME) telephony service, connected over an OSPF-routed WAN and protected end-to-end by a Site-to-Site IPsec VPN (IKEv1, AES-256). Every inter-branch packet — including live VoIP call signaling and audio — travels through the encrypted tunnel, verified with a real.
