@@ -40,6 +40,8 @@ The result: someone picks up an IP Phone at Branch-A, dials an extension at Bran
 
 ## 🗺️ Topology Diagram
 
+![Network topology](images/topology.png)
+
 ```
                     BRANCH-A (Router4 / R1)                          BRANCH-B (Router5 / R2)
 
@@ -310,6 +312,50 @@ C:\>ping 192.168.4.2     (cross-branch, voice VLAN)   → 4/4 received, 0% loss
 - DHCP (Dual-Scope: Data + Voice)
 - 802.1Q VLAN Trunking (Router-on-a-Stick)
 - Cisco IOS CLI
+
+---
+
+## 📸 Screenshots
+
+**IP phone ephone**
+
+![IP phone ephone](images/01-ip-phone-ephone.png)
+
+**IP phones connected**
+
+![IP phones connected](images/02-ip-phones-connected.png)
+
+**Ping**
+
+![Ping](images/03-ping.png)
+
+**R1 ephone IP route**
+
+![R1 ephone IP route](images/04-r1-ephone-ip-route.png)
+
+**R1 IP phone ephone**
+
+![R1 IP phone ephone](images/05-r1-ip-phone-ephone.png)
+
+**Ephone**
+
+![Ephone](images/06-ephone.png)
+
+**R1 isakmp SA access lists**
+
+![R1 isakmp SA access lists](images/07-r1-isakmp-sa-access-lists.png)
+
+**R1 IPsec SA**
+
+![R1 IPsec SA](images/08-r1-ipsec-sa.png)
+
+**IPsec SA subnet1**
+
+![IPsec SA subnet1](images/09-ipsec-sa-subnet1.png)
+
+**IPsec SA subnet2**
+
+![IPsec SA subnet2](images/10-ipsec-sa-subnet2.png)
 
 ---
 
